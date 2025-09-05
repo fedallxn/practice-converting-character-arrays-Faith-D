@@ -1,1 +1,34 @@
-//start here
+/*Task 1: Decode the Following Reversed Messages
+    1. Message 1: " !yako eb ll'uoy dna ,gniog peeK !sgnittes fo yteirav a ni slliks
+        gnidoc esu osla nac uoY !ti teg ll'uoy ,tsisrep uoy fi tub ,tsrif ta drah mees yam
+        gnidoC"
+    2. Message 2: "!ecitcarp htiw retteb teg ll‘uoy ,emit ekaT .tsrif ta drah leef lliw
+        gnitirw edoc tuB"
+    3. Message 3: "!elpoep rehto morf tnereffid on era uoy ,elbuort evah uoy fI
+        .lanoisseforp a ekil leef ot evah t'nod uoY"
+    4. Message 4: ".rettam llits yeht ,smargorp llams etirw ylno nac uoy fI .tnemom
+        tcefrep eht rof tiaw t'noD .yadot trats tsuJ"
+*/
+
+let message1 = `!yako eb ll'uoy dna ,gniog peeK !sgnittes fo yteirav a ni slliks
+gnidoc esu osla nac uoY !ti teg ll'uoy ,tsisrep uoy fi tub ,tsrif ta drah mees yam gnidoC`;
+console.log(message1.split('').reverse().join(''));
+let message2 = `!ecitcarp htiw retteb teg ll‘uoy ,emit ekaT
+.tsrif ta drah leef lliw gnitirw edoc tuB`;
+console.log(message2.split('').reverse().join(''));
+let message3 = `!elpoep rehto morf tnereffid on era uoy ,elbuort evah uoy fI
+.lanoisseforp a ekil leef ot evah t'nod uoY`;
+console.log(message3.split('').reverse().join(''));
+let message4 = `.rettam llits yeht ,smargorp llams etirw ylno nac uoy fI .tnemom
+tcefrep eht rof tiaw t'noD .yadot trats tsuJ`;
+console.log(message4.split('').reverse().join(''));
+
+//Task 2: Write your own reverse message
+let myMessage = `Remember to give yourself frequents breaks. Sometimes when you're stuck,
+it's best to walk away and come back later with a fresh perspective!`;
+let myOthMessage = `Every time you fail, there is an opportunity to learn and grow.
+Don't be afraid to fail!`;
+let secretMessage = myMessage.split('').reverse().join('');
+let secretMessage2 = myOthMessage.split('').reverse().join('');
+console.log(secretMessage);
+console.log(secretMessage2);
